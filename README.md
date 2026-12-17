@@ -11,7 +11,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Mekatronik-M%C3%BChendisi-3FAE6A?style=flat-square" alt="Mekatronik Mühendisi">
-  <img src="https://img.shields.io/badge/3D%20Baskı-4%20yıl-FF7A1A?style=flat-square" alt="3D baskı 4 yıl">
   <img src="https://img.shields.io/badge/Ankara-0F1720?style=flat-square" alt="Ankara">
 </p>
 
